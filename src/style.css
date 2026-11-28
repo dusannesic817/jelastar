@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+html {
+  font-family: "Manrope", sans-serif;
+}
+body{
+  background-color: #f7f7f0;
+  
+ 
+  
+}
+
+@theme {
+  /* Dark */
+  --color-forest-deep: #162C21;
+  --color-green-deep: #12350F;
+
+  /* Main brand */
+  --color-green: #167707;
+
+  /* Secondary / accent greens */
+  --color-green-muted: #5E8F55;
+  --color-green-second: #3F7D3A;
+
+  /* Accent */
+  --color-yellow: #E5B82E;
+
+  /* Light */
+  --color-bone: #F3F1E8;
+  --color-light: #FAFAF7;
+
+  /* Text */
+  --color-dark: #1C241F;
+}
+
+.container{
+  @apply px-6 py-20 lg:py-28 mx-auto max-w-7xl;
+}
