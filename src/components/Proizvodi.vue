@@ -1,49 +1,48 @@
 <script setup>
 import { IconArrowRight } from "@tabler/icons-vue";
 import SectionHeader from "./Section/SectionHeader.vue";
-
 const products = [
   {
     number: "01",
     title: "Rezana građa",
     description:
       "Kvalitetna rezana građa za različite potrebe gradnje i prerade.",
-    image: "/images/gradja.jpg",
+    image: `${import.meta.env.BASE_URL}images/gradja.jpg`,
   },
   {
     number: "02",
     title: "Sečka",
     description:
       "Biomasa od različitih vrsta drveta namenjena za energetsko korišćenje.",
-    image: "/images/secka.jpg",
+    image: `${import.meta.env.BASE_URL}images/secka.jpg`,
   },
   {
     number: "03",
     title: "Pelet",
     description:
       "Biogorivo proizvedeno od drvne sirovine za efikasno grejanje.",
-    image: "/images/briket.jpg",
+    image: `${import.meta.env.BASE_URL}images/briket.jpg`,
   },
   {
     number: "04",
     title: "Briketi",
     description:
       "Kompaktno drvno gorivo namenjeno savremenom i efikasnom grejanju.",
-    image: "/images/pelet.jpg",
+    image: `${import.meta.env.BASE_URL}images/pelet.jpg`,
   },
   {
     number: "05",
     title: "Ogrevno drvo",
     description:
       "Pripremljeno ogrevno drvo za pouzdano i efikasno grejanje.",
-    image: "/images/ogrevno-drvo.jpg",
+    image: `${import.meta.env.BASE_URL}images/ogrevno-drvo.jpg`,
   },
   {
     number: "06",
     title: "Drvo za potpalu",
     description:
       "Suvo i pripremljeno drvo za brzo i jednostavno potpaljivanje.",
-    image: "/images/potpala.jpg",
+    image: `${import.meta.env.BASE_URL}images/potpala.jpg`,
   },
 ];
 </script>
