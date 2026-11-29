@@ -75,7 +75,7 @@ const products = [
 
         <!-- Overlay -->
         <div
-          class="absolute inset-0 bg-linear-to-t from-green-deep/95 via-green-deep/30 to-transparent"
+          class="absolute inset-0 bg-linear-to-t from-black/70 via-black/40 to-transparent"
         ></div>
 
         <!-- Content -->
